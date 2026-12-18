@@ -16,7 +16,7 @@ Logs are written in the standard `auth.log` format, so they can be analysed dire
 
 ## Motivation
 
-The idea came from *Mr. Robot*: a honeypot comes up in the series, and I wanted to understand how one really works. So I built my own. It is a trap that lets attackers come to me, so I can watch what they actually try.
+The idea came from *Mr. Robot*. In season 1, Gideon Goddard, CEO of the security firm Allsafe, turns the compromised E Corp server (CS30) into a honeypot: a decoy that lets the hackers come back while every move they make is monitored. I wanted to understand how that really works, so I built my own. It is a trap that lets attackers come to me, so I can watch what they actually try.
 
 ## Features
 

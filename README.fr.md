@@ -16,7 +16,7 @@ Les journaux sont écrits au format standard `auth.log` : ils s'analysent direct
 
 ## Pourquoi ce projet
 
-L'idée vient de *Mr. Robot* : un honeypot y est évoqué, et j'ai voulu comprendre comment ça fonctionne vraiment. Alors j'ai construit le mien. C'est un piège qui laisse les attaquants venir à moi, pour observer ce qu'ils essaient réellement.
+L'idée vient de *Mr. Robot*. Dans la saison 1, Gideon Goddard, le patron de la société de sécurité Allsafe, transforme le serveur d'E Corp piraté (CS30) en honeypot : un leurre qui laisse les hackers revenir pendant que chacun de leurs gestes est surveillé, pour piéger fsociety. J'ai voulu comprendre comment ça fonctionne vraiment, alors j'ai construit le mien. C'est un piège qui laisse les attaquants venir à moi, pour observer ce qu'ils essaient réellement.
 
 ## Fonctionnalités
 
