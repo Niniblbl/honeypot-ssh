@@ -14,6 +14,10 @@ Logs are written in the standard `auth.log` format, so they can be analysed dire
                                   └──────► honeypot.json ──► statistics (top passwords, IPs, tools)
 ```
 
+## Motivation
+
+I first got the idea for this project after watching *Mr. Robot*. The series made me want to understand how attackers actually behave. Instead of attacking anything, I decided to build a trap and let the attackers come to me, so I could watch what they really try.
+
 ## Features
 
 - **Realistic SSH server** based on libssh: real key exchange and a configurable OpenSSH version banner.

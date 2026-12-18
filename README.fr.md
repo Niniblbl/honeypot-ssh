@@ -14,6 +14,10 @@ Les journaux sont écrits au format standard `auth.log` : ils s'analysent direct
                                 └──────► honeypot.json ──► statistiques (mots de passe, IP, outils)
 ```
 
+## Pourquoi ce projet
+
+L'idée m'est venue après avoir regardé *Mr. Robot*. La série m'a donné envie de comprendre comment les attaquants agissent vraiment. Plutôt que d'attaquer quoi que ce soit, j'ai choisi de construire un piège et de laisser les attaquants venir à moi, pour observer ce qu'ils essaient réellement.
+
 ## Fonctionnalités
 
 - **Serveur SSH réaliste**, basé sur libssh : vraie négociation de clés et bannière de version OpenSSH configurable.
