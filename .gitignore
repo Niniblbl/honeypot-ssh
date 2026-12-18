@@ -1,0 +1,10 @@
+# Binaires
+honeypot
+simulateur
+tests/test_journal
+# Clé d'hôte : propre à chaque installation, jamais publiée
+keys/*
+!keys/.gitkeep
+# Journaux (contiennent les IP des attaquants : données personnelles)
+logs/*
+!logs/.gitkeep
