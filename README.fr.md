@@ -16,7 +16,7 @@ Les journaux sont écrits au format standard `auth.log` : ils s'analysent direct
 
 ## Pourquoi ce projet
 
-L'idée m'est venue après avoir regardé *Mr. Robot*. La série m'a donné envie de comprendre comment les attaquants agissent vraiment. Plutôt que d'attaquer quoi que ce soit, j'ai choisi de construire un piège et de laisser les attaquants venir à moi, pour observer ce qu'ils essaient réellement.
+L'idée vient de *Mr. Robot* : un honeypot y est évoqué, et j'ai voulu comprendre comment ça fonctionne vraiment. Alors j'ai construit le mien. C'est un piège qui laisse les attaquants venir à moi, pour observer ce qu'ils essaient réellement.
 
 ## Fonctionnalités
 

@@ -16,7 +16,7 @@ Logs are written in the standard `auth.log` format, so they can be analysed dire
 
 ## Motivation
 
-I first got the idea for this project after watching *Mr. Robot*. The series made me want to understand how attackers actually behave. Instead of attacking anything, I decided to build a trap and let the attackers come to me, so I could watch what they really try.
+The idea came from *Mr. Robot*: a honeypot comes up in the series, and I wanted to understand how one really works. So I built my own. It is a trap that lets attackers come to me, so I can watch what they actually try.
 
 ## Features
 
